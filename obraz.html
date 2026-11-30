@@ -411,6 +411,11 @@ table.main { position: relative; z-index: 1; }
     height: auto;
     border: 2px inset #7a6498;
 }
+.obraz-ramka iframe {
+    display: block;
+    max-width: 100%;
+    border: 2px inset #7a6498;
+}
 .obraz-nazv {
     margin-top: 12px;
     font-family: Georgia, "Times New Roman", serif;
@@ -705,7 +710,7 @@ html, body, body * {
             <div class="obrazy">
 
                 <div class="obraz">
-                    <div class="obraz-ramka"><img src="obraz1.jpg" alt="Снеговик" onerror="this.parentNode.parentNode.style.display='none'"></div>
+                    <div class="obraz-ramka"><iframe width="440" height="248" src="https://www.youtube.com/embed/16wq6BhvF40?si=jnJ7p9PZp-5xqetl" title="YouTube video player" frameborder="0" allowfullscreen></iframe></div>
                     <div class="obraz-nazv">Небовик</div>
                     <div class="obraz-opis">—</div>
                 </div>
