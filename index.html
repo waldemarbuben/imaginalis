@@ -534,18 +534,12 @@ table.main { position: relative; z-index: 1; }
 .okno a.blizhe:hover { color: #fff6e0; background-color: #6a3a12; }
 
 /* ===== ДИСКОРД ===== */
-.vidzhet {
+.diskord {
     margin: 0;
     border: 2px inset #8c8470;
     background-color: #2a1a10;
 }
-.vidzhet iframe { display: block; border: 0; }
-.vidzhet-ssylka {
-    margin: 6px 0 0 0;
-    font-size: 10px;
-    line-height: 1.4;
-    text-align: center;
-}
+.diskord img { display: block; border: 0; }
 
 #prosmotr {
     display: none;
@@ -877,8 +871,10 @@ html, body, body * {
                 &raquo; <a href="texts.html" target="_blank">Тексты</a><br>
                 &raquo; <span id="obrazy" onmouseover="pokazPodskazku(event)" onmousemove="dvigPodskazku(event)" onmouseout="skrytPodskazku()">Образы</span>
                 <hr size="1" color="#c9631a" style="margin:14px 0;">
-                <div class="vidzhet"><iframe src="https://discord.com/widget?id=505407229906649090&amp;theme=dark" width="100%" height="150" title="Discord" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">Ваш браузер не поддерживает плавающие фреймы.</iframe></div>
-                <div class="vidzhet-ssylka">(если окошко не видно &mdash; <a href="https://discord.gg/c6j59bv8ka" target="_blank" rel="noopener">зайти на сервер в Discord</a>)</div>
+                <div class="diskord"><img src="discord.png" width="160" height="168" border="0" alt="Discord-сервер imaginalis.ru" usemap="#diskord"></div>
+                <map name="diskord">
+                    <area shape="rect" coords="8,130,152,160" href="https://discord.gg/c6j59bv8ka" target="_blank" rel="noopener" alt="Присоединиться к Discord" title="Присоединиться">
+                </map>
                 <hr size="1" color="#c9631a" style="margin:12px 0 8px 0;">
                 <b>Друзья:</b><br>
                 <a href="https://hermeticum.ru" target="_blank" rel="noopener" title="Иуля Цятба — hermeticum.ru"><img src="hermeticum_futer.gif" width="136" height="20" alt="Иуля Цятба — hermeticum.ru" border="0" style="display:block; margin-top:4px; max-width:100%;"></a>
